@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Neuroscience Blog</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">YOUR NAME</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="works.html">Favorite Works</a></li>
+      <li><a href="research.html">My Research</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-tag">Neuroscience · Simplified</div>
+    <h1 class="hero-title">The brain is<br/><em>stranger</em> than you think.</h1>
+    <p class="hero-sub">Weekly breakdowns of new neuroscience research — written for curious people, not just scientists.</p>
+    <div class="hero-cta">
+      <a href="https://substack.com" target="_blank" class="btn-primary">Read on Substack →</a>
+      <a href="blog.html" class="btn-ghost">Browse posts</a>
+    </div>
+    <div class="hero-pulse">
+      <span class="pulse-dot"></span>
+      <span class="pulse-text">New post every week</span>
+    </div>
+  </section>
+
+  <!-- LATEST POSTS -->
+  <section class="section">
+    <div class="section-label">Latest</div>
+    <h2 class="section-title">Recent Posts</h2>
+    <div class="posts-grid">
+
+      <a href="https://substack.com" target="_blank" class="post-card">
+        <div class="post-tag">New Research</div>
+        <h3>How Sleep Rewires Your Brain Each Night</h3>
+        <p>Scientists discovered that during deep sleep, cerebrospinal fluid pulses through the brain in waves — flushing out toxic proteins linked to Alzheimer's.</p>
+        <div class="post-meta">June 15, 2025 · 5 min read</div>
+      </a>
+
+      <a href="https://substack.com" target="_blank" class="post-card">
+        <div class="post-tag">Interesting Read</div>
+        <h3>The Neuroscience of Why Music Gives You Chills</h3>
+        <p>Not everyone gets goosebumps from music. Researchers think those who do have stronger connections between the auditory cortex and emotional processing regions.</p>
+        <div class="post-meta">June 8, 2025 · 4 min read</div>
+      </a>
+
+      <a href="https://substack.com" target="_blank" class="post-card">
+        <div class="post-tag">Deep Dive</div>
+        <h3>What Psychedelics Actually Do to Your Brain</h3>
+        <p>New neuroimaging studies show psilocybin dramatically increases "brain entropy" — making neural firing more random and flexible. Here's what that means.</p>
+        <div class="post-meta">June 1, 2025 · 7 min read</div>
+      </a>
+
+    </div>
+    <div class="section-footer">
+      <a href="blog.html" class="btn-ghost">View all posts →</a>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about-strip">
+    <div class="about-strip-inner">
+      <div class="about-strip-text">
+        <div class="section-label">Who's writing this</div>
+        <h2>Hi, I'm <span class="highlight">Your Name</span>.</h2>
+        <p>I'm a neuroscience student/researcher who got tired of good science being locked behind jargon. Every week I read the latest papers so you don't have to — then I explain what they actually mean.</p>
+        <a href="about.html" class="btn-ghost">More about me →</a>
+      </div>
+      <div class="about-strip-visual">
+        <div class="brain-art">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="brain-svg">
+            <circle cx="100" cy="100" r="60" fill="none" stroke="var(--accent)" stroke-width="1.5" opacity="0.3"/>
+            <circle cx="100" cy="100" r="40" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.2"/>
+            <circle cx="100" cy="100" r="20" fill="var(--accent)" opacity="0.1"/>
+            <line x1="100" y1="40" x2="100" y2="160" stroke="var(--accent)" stroke-width="0.8" opacity="0.15"/>
+            <line x1="40" y1="100" x2="160" y2="100" stroke="var(--accent)" stroke-width="0.8" opacity="0.15"/>
+            <line x1="57" y1="57" x2="143" y2="143" stroke="var(--accent)" stroke-width="0.8" opacity="0.15"/>
+            <line x1="143" y1="57" x2="57" y2="143" stroke="var(--accent)" stroke-width="0.8" opacity="0.15"/>
+            <circle cx="100" cy="40" r="4" fill="var(--accent)" opacity="0.6"/>
+            <circle cx="160" cy="100" r="4" fill="var(--accent)" opacity="0.6"/>
+            <circle cx="100" cy="160" r="4" fill="var(--accent)" opacity="0.6"/>
+            <circle cx="40" cy="100" r="4" fill="var(--accent)" opacity="0.6"/>
+            <circle cx="143" cy="57" r="4" fill="var(--accent)" opacity="0.6"/>
+            <circle cx="143" cy="143" r="4" fill="var(--accent)" opacity="0.6"/>
+            <circle cx="57" cy="57" r="4" fill="var(--accent)" opacity="0.6"/>
+            <circle cx="57" cy="143" r="4" fill="var(--accent)" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE STRIP -->
+  <section class="subscribe-strip">
+    <div class="subscribe-inner">
+      <div class="mono-tag">substack</div>
+      <h2>Get it in your inbox.</h2>
+      <p>Every week, one new piece of neuroscience — explained clearly, free forever.</p>
+      <a href="https://substack.com" target="_blank" class="btn-primary">Subscribe on Substack →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="nav-logo">YOUR NAME</span>
+      <div class="footer-links">
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="https://substack.com" target="_blank">Substack</a>
+      </div>
+      <span class="footer-copy">© 2025</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

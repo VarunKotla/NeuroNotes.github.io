@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog | Your Name</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">YOUR NAME</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="works.html">Favorite Works</a></li>
+      <li><a href="research.html">My Research</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </nav>
+
+  <section class="page-hero">
+    <div class="section-label">All posts</div>
+    <h1>The Blog</h1>
+    <p>Weekly neuroscience — research summaries, interesting reads, and deep dives. No PhD required.</p>
+  </section>
+
+  <!-- FILTER TAGS -->
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterPosts('all')">All</button>
+    <button class="filter-btn" onclick="filterPosts('new-research')">New Research</button>
+    <button class="filter-btn" onclick="filterPosts('interesting-read')">Interesting Read</button>
+    <button class="filter-btn" onclick="filterPosts('deep-dive')">Deep Dive</button>
+  </div>
+
+  <section class="section blog-section">
+    <div class="posts-grid" id="posts-container">
+
+      <a href="https://substack.com" target="_blank" class="post-card" data-tag="new-research">
+        <div class="post-tag">New Research</div>
+        <h3>How Sleep Rewires Your Brain Each Night</h3>
+        <p>Scientists discovered that during deep sleep, cerebrospinal fluid pulses through the brain in waves — flushing out toxic proteins linked to Alzheimer's.</p>
+        <div class="post-meta">June 15, 2025 · 5 min read</div>
+      </a>
+
+      <a href="https://substack.com" target="_blank" class="post-card" data-tag="interesting-read">
+        <div class="post-tag">Interesting Read</div>
+        <h3>The Neuroscience of Why Music Gives You Chills</h3>
+        <p>Not everyone gets goosebumps from music. Researchers think those who do have stronger connections between the auditory cortex and emotional processing regions.</p>
+        <div class="post-meta">June 8, 2025 · 4 min read</div>
+      </a>
+
+      <a href="https://substack.com" target="_blank" class="post-card" data-tag="deep-dive">
+        <div class="post-tag">Deep Dive</div>
+        <h3>What Psychedelics Actually Do to Your Brain</h3>
+        <p>New neuroimaging studies show psilocybin dramatically increases "brain entropy" — making neural firing more random and flexible.</p>
+        <div class="post-meta">June 1, 2025 · 7 min read</div>
+      </a>
+
+      <a href="https://substack.com" target="_blank" class="post-card" data-tag="new-research">
+        <div class="post-tag">New Research</div>
+        <h3>The Brain Region That Makes You Feel Lost</h3>
+        <p>A new study pinpoints how grid cells in the entorhinal cortex construct our internal GPS — and what happens when they go wrong.</p>
+        <div class="post-meta">May 25, 2025 · 6 min read</div>
+      </a>
+
+      <a href="https://substack.com" target="_blank" class="post-card" data-tag="interesting-read">
+        <div class="post-tag">Interesting Read</div>
+        <h3>Are We Born With Empathy?</h3>
+        <p>Mirror neurons were once called "the neurons that shaped civilization." The reality is more complicated — and more interesting.</p>
+        <div class="post-meta">May 18, 2025 · 5 min read</div>
+      </a>
+
+      <a href="https://substack.com" target="_blank" class="post-card" data-tag="deep-dive">
+        <div class="post-tag">Deep Dive</div>
+        <h3>Neuroplasticity: What It Actually Means</h3>
+        <p>The word "neuroplasticity" gets thrown around a lot. Here's what the science actually says about how much the brain can change — and how.</p>
+        <div class="post-meta">May 11, 2025 · 8 min read</div>
+      </a>
+
+    </div>
+
+    <div class="substack-note">
+      <p>All posts are also available on Substack — subscribe to get them in your inbox every week.</p>
+      <a href="https://substack.com" target="_blank" class="btn-primary">Subscribe →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="nav-logo">YOUR NAME</span>
+      <div class="footer-links">
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="https://substack.com" target="_blank">Substack</a>
+      </div>
+      <span class="footer-copy">© 2025</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
